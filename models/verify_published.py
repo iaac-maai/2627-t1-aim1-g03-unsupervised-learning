@@ -10,7 +10,7 @@ import numpy as np
 import pandas as pd
 
 REVISION = '723762febcfffdaf114f2ae835a3f8d8912ea7d3'
-BASE = f'https://huggingface.co/iaac-maai/day3-group3-mumbai-rental-profiles/resolve/{REVISION}/'
+BASE = f'https://huggingface.co/iaac-maai/2627-t1-aim1-g03-mumbai-rental-profile-clustering/resolve/{REVISION}/'
 EXPECTED = '4bf93aaa563afbef19d59aeb86bc0fca5e2b212d03d2bdfff542ca11a46deb1b'
 
 with tempfile.TemporaryDirectory() as folder:

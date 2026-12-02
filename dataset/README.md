@@ -15,16 +15,18 @@ configs:
       - split: train
         path: mumbai_rental_profiles.csv
 ---
-# Mumbai rental physical profiles - enriched dataset
+# Assignment 03 — Unsupervised Learning
+
+## Mumbai Rental Physical Profiles — Enriched Dataset
 
 
-Dataset derived from the Group 3 Day 3 analysis. Authors: Ahmed Belahcen, Nandini Rathod, Sanjana Kiran and Akanksha Dhumal, Group 3, AI Methods I, IAAC MaAI 2026/27.
+Dataset derived from the Group 03 Assignment 03 — Unsupervised Learning analysis. Authors: Ahmed Belahcen, Nandini Rathod, Sanjana Kiran and Akanksha Dhumal, Group 03 | IAAC MaAI 2026–2027 | Term 1 | AI Methods I.
 
 
 ## Source, license and changes
 
 
-Source: [cleaned Day 2 snapshot](https://github.com/iaac-maai/group-3-day2-assignment/blob/6b2a6d17af8c4d8950f12e60dc97f8b9a8d4dbc1/data/mumbai_cleaned.csv), derived from Harshal Honde's [Property Rental Listings Dataset](https://www.kaggle.com/datasets/harshalhonde/property-rental-listings-dataset). The dataset is attributed under the source's declared CC BY 4.0 license; the existing project code/model license is MIT (see https://github.com/iaac-maai/group-3-day3-assignment/blob/main/LICENSE). MIT does not replace the source data's attribution/license. Original collection date and listing verification are unavailable.
+Source: [cleaned Day 2 snapshot](https://github.com/iaac-maai/2627-t1-aim1-g03-supervised-learning/blob/6b2a6d17af8c4d8950f12e60dc97f8b9a8d4dbc1/data/mumbai_cleaned.csv), derived from Harshal Honde's [Property Rental Listings Dataset](https://www.kaggle.com/datasets/harshalhonde/property-rental-listings-dataset). The dataset is attributed under the source's declared CC BY 4.0 license; the existing project code/model license is MIT (see https://github.com/iaac-maai/2627-t1-aim1-g03-unsupervised-learning/blob/main/LICENSE). MIT does not replace the source data's attribution/license. Original collection date and listing verification are unavailable.
 
 
 This derivative retains all 18,846 rows, adds preprocessing fields, five named cluster assignments and PCA/t-SNE coordinates, and selects 22 columns. Original missing values remain visible; imputation is in separate engineered fields. Titles, descriptions and image links are omitted. No rows are claimed to be unique dwellings and no personal-identity audit of the original source is implied. There is one full exploratory table, not supervised train/test splits. Collection date is unknown.
@@ -102,7 +104,7 @@ Listings are not verified unique dwellings. Repeated characteristics influence w
 ```python
 import pandas as pd
 import matplotlib.pyplot as plt
-df = pd.read_csv("https://huggingface.co/datasets/iaac-maai/group3-day3-mumbai-rental-profiles/resolve/main/mumbai_rental_profiles.csv")
+df = pd.read_csv("https://huggingface.co/datasets/iaac-maai/2627-t1-aim1-g03-mumbai-rental-profiles/resolve/main/mumbai_rental_profiles.csv")
 for name, group in df.groupby("cluster_name"):
     plt.scatter(group.pca_x, group.pca_y, s=3, alpha=.3, label=name)
 plt.xlabel("PC1"); plt.ylabel("PC2")
@@ -110,7 +112,7 @@ plt.legend(); plt.show()
 ```
 
 
-The fitted model and working inference example are published on [Hugging Face](https://huggingface.co/iaac-maai/day3-group3-mumbai-rental-profiles). Numerical evaluation and the full notebook are available in the GitHub repository.
+The fitted model and working inference example are published on [Hugging Face](https://huggingface.co/iaac-maai/2627-t1-aim1-g03-mumbai-rental-profiles). Numerical evaluation and the full notebook are available in the GitHub repository.
 
 
 ![PCA and t-SNE by physical profile](cluster_map.png)
@@ -125,7 +127,7 @@ Source SHA256: `354d28e07432137cdc97a2197a556269137e74135af01186420e2e2917a19ee9
 ## Code and reproducibility
 
 
-[Group 3 GitHub repository](https://github.com/iaac-maai/group-3-day3-assignment), notebook `notebook/unsupervised_learning.ipynb`.
+[Group 3 GitHub repository](https://github.com/iaac-maai/2627-t1-aim1-g03-unsupervised-learning), notebook `notebook/unsupervised_learning.ipynb`.
 
 
 ![Typical profiles and held-aside rents](cluster_profiles.png)
@@ -136,7 +138,7 @@ Source SHA256: `354d28e07432137cdc97a2197a556269137e74135af01186420e2e2917a19ee9
 ## Published model
 
 
-The trained K-Means pipeline, model card and usage example are available on [Hugging Face](https://huggingface.co/iaac-maai/day3-group3-mumbai-rental-profiles). It assigns physical-profile clusters from area, bedrooms and bathrooms; it does not predict rent.
+The trained K-Means pipeline, model card and usage example are available on [Hugging Face](https://huggingface.co/iaac-maai/2627-t1-aim1-g03-mumbai-rental-profiles). It assigns physical-profile clusters from area, bedrooms and bathrooms; it does not predict rent.
 
 ## Reading the figures
 
@@ -144,5 +146,5 @@ The cluster map shows the same five assignments in PCA and t-SNE. PCA preserves 
 
 ## Related
 
-- [GitHub repository and notebook](https://github.com/iaac-maai/group-3-day3-assignment)
-- [Published clustering model and model card](https://huggingface.co/iaac-maai/day3-group3-mumbai-rental-profiles)
+- [GitHub repository and notebook](https://github.com/iaac-maai/2627-t1-aim1-g03-unsupervised-learning)
+- [Published clustering model and model card](https://huggingface.co/iaac-maai/2627-t1-aim1-g03-mumbai-rental-profiles)

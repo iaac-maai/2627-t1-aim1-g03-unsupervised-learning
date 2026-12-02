@@ -1,9 +1,10 @@
-# Mumbai rental profiles — Group 3, Day 3
+# Assignment 03 — Unsupervised Learning
 
-Ahmed Belahcen, Nandini Rathod, Sanjana Kiran and Akanksha Dhumal. AI Methods I, IAAC MaAI 2026/27.
+## Mumbai Rental Profiles
+Ahmed Belahcen, Nandini Rathod, Sanjana Kiran and Akanksha Dhumal. IAAC MaAI 2026–2027 | Term 1 | AI Methods I | Group 03.
 
-- **Trained model and model card:** https://huggingface.co/iaac-maai/day3-group3-mumbai-rental-profiles
-- **Enriched dataset:** https://huggingface.co/datasets/iaac-maai/group3-day3-mumbai-rental-profiles
+- **Trained model and model card:** https://huggingface.co/iaac-maai/2627-t1-aim1-g03-mumbai-rental-profile-clustering
+- **Enriched dataset:** https://huggingface.co/datasets/iaac-maai/2627-t1-aim1-g03-mumbai-rental-profiles
 - **Notebook:** [notebook/unsupervised_learning.ipynb](notebook/unsupervised_learning.ipynb)
 
 ## Use case
@@ -69,7 +70,7 @@ Advertisements are not verified transactions or unique dwellings. Repeated listi
 | `models/` | Model card, evaluation and inference example; generated joblib files ignored |
 | `dataset/` | Dataset card and figures; generated CSV exports ignored |
 | `requirements.txt` | Pinned analysis dependencies |
-| `.github/workflows/validate-day3.yml` | Fresh-environment notebook and published-model checks |
+| `.github/workflows/validate-unsupervised-learning.yml` | Fresh-environment notebook and published-model checks |
 
 Published model binaries and enriched CSV files belong on Hugging Face. Running the notebook regenerates their local canonical filenames; it does not upload or replace the published artifacts. Run `python models/verify_published.py` to download the pinned Hub model into a fresh temporary folder, check its checksum, predict a hand-made example and compare every regenerated cluster assignment.
 

@@ -7,12 +7,15 @@ tags:
   - unsupervised-learning
   - housing
 ---
-# Mumbai physical rental profiles - K-Means
+# Assignment 03 — Unsupervised Learning
 
-Developed by Ahmed Belahcen, Nandini Rathod, Sanjana Kiran and Akanksha Dhumal, Group 3, AI Methods I, IAAC MaAI 2026/27. See the existing MIT LICENSE for code/model terms; source data retains CC BY 4.0 attribution.
+## Mumbai Physical Rental Profiles — K-Means Clustering
 
-- **GitHub:** https://github.com/iaac-maai/group-3-day3-assignment
-- **Dataset:** https://huggingface.co/datasets/iaac-maai/group3-day3-mumbai-rental-profiles
+Developed by Ahmed Belahcen, Nandini Rathod, Sanjana Kiran and Akanksha Dhumal, Group 03 | IAAC MaAI 2026–2027 | Term 1 | AI Methods I. 
+See the existing MIT LICENSE for code/model terms; source data retains CC BY 4.0 attribution.
+
+- **GitHub:** https://github.com/iaac-maai/2627-t1-aim1-g03-unsupervised-learning
+- **Dataset:** https://huggingface.co/datasets/iaac-maai/2627-t1-aim1-g03-mumbai-rental-profiles
 
 ## Model at a glance
 
@@ -68,7 +71,7 @@ import json, joblib, pandas as pd
 from urllib.request import urlretrieve
 from pathlib import Path
 
-repo = "https://huggingface.co/iaac-maai/day3-group3-mumbai-rental-profiles/resolve/main/"
+repo = "https://huggingface.co/iaac-maai/2627-t1-aim1-g03-mumbai-rental-profile-clustering/resolve/main/"
 folder = Path("downloaded_model")
 folder.mkdir(exist_ok=True)
 for name in ("model.joblib", "cluster_names.json"):
@@ -92,6 +95,6 @@ Listings are not verified unique dwellings. Repeated characteristics influence w
 
 ## Training data and attribution
 
-Source: [cleaned Day 2 snapshot](https://github.com/iaac-maai/group-3-day2-assignment/blob/6b2a6d17af8c4d8950f12e60dc97f8b9a8d4dbc1/data/mumbai_cleaned.csv), derived from Harshal Honde's [Property Rental Listings Dataset](https://www.kaggle.com/datasets/harshalhonde/property-rental-listings-dataset). The dataset is attributed under the source's declared CC BY 4.0 license; the existing project code/model license is MIT (see LICENSE). MIT does not replace the source data's attribution/license. Original collection date and listing verification are unavailable.
+Source: [cleaned Day 2 snapshot](https://github.com/iaac-maai/2627-t1-aim1-g03-supervised-learning/blob/6b2a6d17af8c4d8950f12e60dc97f8b9a8d4dbc1/data/mumbai_cleaned.csv), derived from Harshal Honde's [Property Rental Listings Dataset](https://www.kaggle.com/datasets/harshalhonde/property-rental-listings-dataset). The dataset is attributed under the source's declared CC BY 4.0 license; the existing project code/model license is MIT (see LICENSE). MIT does not replace the source data's attribution/license. Original collection date and listing verification are unavailable.
 
 Source snapshot SHA256: `354d28e07432137cdc97a2197a556269137e74135af01186420e2e2917a19ee9`.

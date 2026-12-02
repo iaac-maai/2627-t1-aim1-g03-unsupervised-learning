@@ -1,4 +1,4 @@
-name: Validate Day 3 notebook
+name: Validate Assignment 03 - Unsupervised Learning
 on:
   push:
     branches: [main, fix/day3-cleanup]
@@ -50,7 +50,7 @@ jobs:
         run: python models/verify_published.py
       - uses: actions/upload-artifact@v4
         with:
-          name: day3-executed
+          name: unsupervised-learning-executed
           path: |
             notebook/unsupervised_learning.ipynb
             dataset/mumbai_rental_profiles.csv
